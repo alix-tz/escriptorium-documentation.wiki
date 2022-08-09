@@ -15,3 +15,24 @@
 
     Write a legend
 ```
+
+## Create a link
+
+```txt
+
+This is an `inline link <https://some.adresse.somewhere>`_.
+
+This is a `ref link`_.
+
+.. :_a ref link: https://some.adresse.somewhere
+``` 
+
+## Create links to other part of the doc
+
+```txt
+Check out the :doc:`usage` section for further information, including
+how to :ref:`installation` the project.
+``` 
+
+- `:doc:\`usage\`` will refer to the file name.
+- `:ref:\`installation\`` will refer to subsection marked with `.. _installation:`   

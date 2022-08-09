@@ -16,7 +16,7 @@
     Write a legend
 ```
 
-## Create a link
+### Create a link
 
 ```txt
 
@@ -27,7 +27,7 @@ This is a `ref link`_.
 .. :_a ref link: https://some.adresse.somewhere
 ``` 
 
-## Create links to other part of the doc
+### Create links to other part of the doc
 
 ```txt
 Check out the :doc:`usage` section for further information, including
@@ -47,7 +47,7 @@ will refer to the file name.
 
 will refer to subsection marked with `.. _installation:`   
 
-## Create a note
+### Create a note
 
 ```txt
 .. note::

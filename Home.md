@@ -34,5 +34,15 @@ Check out the :doc:`usage` section for further information, including
 how to :ref:`installation` the project.
 ``` 
 
-- `:doc:\`usage\`` will refer to the file name.
-- `:ref:\`installation\`` will refer to subsection marked with `.. _installation:`   
+```txt
+:doc:`usage`
+``` 
+
+will refer to the file name.
+
+
+```txt
+:ref:`installation`
+``` 
+
+will refer to subsection marked with `.. _installation:`   

@@ -46,3 +46,14 @@ will refer to the file name.
 ``` 
 
 will refer to subsection marked with `.. _installation:`   
+
+## Create a note
+
+```txt
+.. note::
+
+   Blablabla
+
+
+``` 
+

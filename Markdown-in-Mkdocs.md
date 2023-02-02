@@ -164,6 +164,29 @@ Thanks to the activation of "`pymdownx.details`", it is possible to use fancier 
 
 ```
 
-
 <!-- - https://squidfunk.github.io/mkdocs-material/reference/admonitions/ -->
 
+## Keys
+
+The "`pymdownx.keys`" extension is activated, which enables the rendering of keyboard key combinations. The syntax is fairly simple but requires to take a look at the official key names.
+
+The combination is surrounded by two `++` signs and each key is separated by a single `+` sign.
+
+```
+Press ++shift+right-button++
+```
+
+The list of the key names can be found here: https://facelessuser.github.io/pymdown-extensions/extensions/keys/#extendingmodifying-key-map-index
+
+Here are some of the most common ones:
+- `control`
+- `shift`
+- `backspace`
+- `delete`
+- `alt`
+- `alt-graph`
+- `command`
+
+In general, the syntax does not support capital letters so `++control+c++` would show `Ctrl+C` but `++Control+C++` wouldn't work. 
+
+Lastly, note that the way the keys are render can differ from one browser to another. 

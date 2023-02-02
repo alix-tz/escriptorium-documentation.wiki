@@ -139,9 +139,9 @@ The syntax is fairly simple:
 ```
 
 The supported types that we recommend using in this documentation are:
-- note: to highlight an important element of additional information
-- warning: to highlight a warning on a feature (ex: a known bug) or on the documentation (ex: an section currently under revision)
-- tips: to provide any additional information which is not essential to using a feature described in the documentation.
+- `note`: to highlight an important element of additional information
+- `warning`: to highlight a warning on a feature (ex: a known bug) or on the documentation (ex: an section currently under revision)
+- `tips`: to provide any additional information which is not essential to using a feature described in the documentation.
 
 Using other types (abstract, info, success, question, failure, danger, bug, example, quote) should be discussed in an issue.
 

@@ -189,4 +189,4 @@ Here are some of the most common ones:
 
 In general, the syntax does not support capital letters so `++control+c++` would show `Ctrl+C` but `++Control+C++` wouldn't work. 
 
-Lastly, note that the way the keys are render can differ from one browser to another. 
+To modify the rendering of the keys, see the "KEYS" section in `src/css/extrq.css` and "key_map" in `mkdocs.yml`.
